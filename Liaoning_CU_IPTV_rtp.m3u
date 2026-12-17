@@ -61,6 +61,8 @@ rtp://232.0.0.6:1234
 rtp://232.0.0.43:1234
 #EXTINF:-1 group-title="央视",CGTN法语
 rtp://232.0.0.8:1234
+#EXTINF:-1 group-title="辽宁",辽宁卫视4K
+rtp://232.0.0.120:1234
 #EXTINF:-1 group-title="辽宁",辽宁卫视
 rtp://232.0.0.126:1234
 #EXTINF:-1 group-title="辽宁",辽宁都市
@@ -95,8 +97,6 @@ rtp://232.0.0.215:1234
 rtp://232.0.0.228:1234
 #EXTINF:-1 group-title="辽宁",盘锦都市
 rtp://232.0.0.183:1234
-#EXTINF:-1 group-title="卫视",辽宁卫视4K
-rtp://232.0.0.120:1234
 #EXTINF:-1 group-title="卫视",北京卫视4K
 rtp://232.0.0.20:1234
 #EXTINF:-1 group-title="卫视",广东卫视4K
