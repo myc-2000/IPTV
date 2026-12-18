@@ -118,9 +118,9 @@ rtp://232.0.0.195:1234
 #EXTINF:-1 group-title="卫视",贵州卫视4K
 rtp://232.0.0.36:1234
 #EXTINF:-1 group-title="卫视",重庆卫视4K
-rtp://232.0.0.65:1234
-#EXTINF:-1 group-title="卫视",江西卫视4K
 rtp://232.0.0.103:1234
+#EXTINF:-1 group-title="卫视",江西卫视4K
+rtp://232.0.0.65:1234
 #EXTINF:-1 group-title="卫视",天津卫视4K
 rtp://232.0.0.112:1234
 #EXTINF:-1 group-title="卫视",北京卫视
