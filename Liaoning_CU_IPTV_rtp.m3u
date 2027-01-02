@@ -83,8 +83,6 @@ rtp://232.0.0.253:1234
 rtp://232.0.0.254:1234
 #EXTINF:-1 group-title="辽宁",营口新闻综合
 rtp://232.0.0.214:1234
-#EXTINF:-1 group-title="辽宁",营口辽河文化生活
-rtp://232.0.0.215:1234
 #EXTINF:-1 group-title="辽宁",盘锦新闻综合
 rtp://232.0.0.228:1234
 #EXTINF:-1 group-title="辽宁",盘锦都市
